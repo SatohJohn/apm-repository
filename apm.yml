@@ -1,0 +1,28 @@
+name: apm-repository
+version: 1.0.0
+description: APM project for apm-repository
+author: SatohJohn
+dependencies:
+  apm:
+  - google/skills/cloud/products/cloud-run/cloud-run-basics
+  - google/skills/cloud/products/agent-platform/gemini-api
+  - google/skills/cloud/products/alloydb/alloydb-basics
+  - google/skills/cloud/products/bigquery/bigquery-basics
+  - google/skills/cloud/products/cloud-sql/cloud-sql-basics
+  - google/skills/cloud/products/firebase/firebase-basics
+  - google/skills/cloud/products/kubernetes-engine/gke-basics
+  - google/skills/cloud/recipes/google-cloud-networking-observability
+  - google/skills/cloud/recipes/google-cloud-recipe-auth
+  - google/skills/cloud/recipes/google-cloud-recipe-onboarding
+  - google/skills/cloud/well-architected-framework/google-cloud-waf-cost-optimization
+  - google/skills/cloud/well-architected-framework/google-cloud-waf-reliability
+  - google/skills/cloud/well-architected-framework/google-cloud-waf-security
+  - google/agents-cli/skills/google-agents-cli-adk-code
+  - google/agents-cli/skills/google-agents-cli-deploy
+  - google/agents-cli/skills/google-agents-cli-eval
+  - google/agents-cli/skills/google-agents-cli-observability
+  - google/agents-cli/skills/google-agents-cli-publish
+  - google/agents-cli/skills/google-agents-cli-scaffold
+  - google/agents-cli/skills/google-agents-cli-workflow
+  mcp: []
+scripts: {}

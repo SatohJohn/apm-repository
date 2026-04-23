@@ -1,0 +1,184 @@
+lockfile_version: '1'
+generated_at: '2026-04-23T08:42:22.112822+00:00'
+apm_version: 0.8.12
+dependencies:
+- repo_url: google/agents-cli
+  host: github.com
+  resolved_commit: 91f133b6f627b3ff02b2fa4fd698c4107bf69ce8
+  virtual_path: skills/google-agents-cli-adk-code
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .github/skills/google-agents-cli-adk-code
+  content_hash: sha256:c53f5398f9890c8d892426e878dfa6f0d0505b3a6463b6ae71e02865c9eedad7
+- repo_url: google/agents-cli
+  host: github.com
+  resolved_commit: 91f133b6f627b3ff02b2fa4fd698c4107bf69ce8
+  virtual_path: skills/google-agents-cli-deploy
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .github/skills/google-agents-cli-deploy
+  content_hash: sha256:a9083429541bcb2137c38a2c100b13b4fbd25ff7d5108f4f4d2ecf40e126a232
+- repo_url: google/agents-cli
+  host: github.com
+  resolved_commit: 91f133b6f627b3ff02b2fa4fd698c4107bf69ce8
+  virtual_path: skills/google-agents-cli-eval
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .github/skills/google-agents-cli-eval
+  content_hash: sha256:b8be9b1705a6b09e95284fa21e6df378382fe6de768e8a8b6096a1d3c039ae23
+- repo_url: google/agents-cli
+  host: github.com
+  resolved_commit: 91f133b6f627b3ff02b2fa4fd698c4107bf69ce8
+  virtual_path: skills/google-agents-cli-observability
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .github/skills/google-agents-cli-observability
+  content_hash: sha256:3ffd59b3f5fd8992bb2e54b20be8839d89c7dbdd96382c5be66522c2305355b8
+- repo_url: google/agents-cli
+  host: github.com
+  resolved_commit: 91f133b6f627b3ff02b2fa4fd698c4107bf69ce8
+  virtual_path: skills/google-agents-cli-publish
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .github/skills/google-agents-cli-publish
+  content_hash: sha256:a2651eaa70010a3224c76c923338616d5be3ff809a1ce12fc23ba1dbd529d4c1
+- repo_url: google/agents-cli
+  host: github.com
+  resolved_commit: 91f133b6f627b3ff02b2fa4fd698c4107bf69ce8
+  virtual_path: skills/google-agents-cli-scaffold
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .github/skills/google-agents-cli-scaffold
+  content_hash: sha256:8868983d199787cce0baba252a88271954272d2f04010a9abd245aac06550678
+- repo_url: google/agents-cli
+  host: github.com
+  resolved_commit: 91f133b6f627b3ff02b2fa4fd698c4107bf69ce8
+  virtual_path: skills/google-agents-cli-workflow
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .github/skills/google-agents-cli-workflow
+  content_hash: sha256:08a69ab1e01b1c5e9480b4683ba2661b680ce302b34a9d1f917a89365731bdb0
+- repo_url: google/skills
+  host: github.com
+  resolved_commit: cef6ac37ac85699c778f28e48433dc52e63c0605
+  virtual_path: cloud/products/cloud-run/cloud-run-basics
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .github/skills/cloud-run-basics
+  content_hash: sha256:efaf99a11574fcff655f876ff66c48bf32aaf19282c165f609e10ef48595e8e3
+- repo_url: google/skills
+  host: github.com
+  resolved_commit: cef6ac37ac85699c778f28e48433dc52e63c0605
+  virtual_path: cloud/products/agent-platform/gemini-api
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .github/skills/gemini-api
+  content_hash: sha256:819ff5f1b9f3ac9b201350d17056adf6481fc1fc84498a49ca82777e3f9c3207
+- repo_url: google/skills
+  host: github.com
+  resolved_commit: cef6ac37ac85699c778f28e48433dc52e63c0605
+  virtual_path: cloud/products/alloydb/alloydb-basics
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .github/skills/alloydb-basics
+  content_hash: sha256:decc2076da65d8f5c525596f91943d246734b8095e4807278e2796b0f3a795cf
+- repo_url: google/skills
+  host: github.com
+  resolved_commit: cef6ac37ac85699c778f28e48433dc52e63c0605
+  virtual_path: cloud/products/bigquery/bigquery-basics
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .github/skills/bigquery-basics
+  content_hash: sha256:04dd51bfa4b48460eb3f3140af93386e8dba254212d2457f97ef90a41eec780a
+- repo_url: google/skills
+  host: github.com
+  resolved_commit: cef6ac37ac85699c778f28e48433dc52e63c0605
+  virtual_path: cloud/products/cloud-sql/cloud-sql-basics
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .github/skills/cloud-sql-basics
+  content_hash: sha256:8385aa80015627fef3104adf743cee7a81bda47c8ccebf182050638ad0fb0f2d
+- repo_url: google/skills
+  host: github.com
+  resolved_commit: cef6ac37ac85699c778f28e48433dc52e63c0605
+  virtual_path: cloud/products/firebase/firebase-basics
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .github/skills/firebase-basics
+  content_hash: sha256:4001c581f6a7c1ddddf826b473b71e30003c820a91db313d1dbc44892910e310
+- repo_url: google/skills
+  host: github.com
+  resolved_commit: cef6ac37ac85699c778f28e48433dc52e63c0605
+  virtual_path: cloud/products/kubernetes-engine/gke-basics
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .github/skills/gke-basics
+  content_hash: sha256:e66b40a75538dc4229a2ac2c74a3ffc2122564a635a9270a0ab2e04f5c60b655
+- repo_url: google/skills
+  host: github.com
+  resolved_commit: cef6ac37ac85699c778f28e48433dc52e63c0605
+  virtual_path: cloud/recipes/google-cloud-networking-observability
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .github/skills/google-cloud-networking-observability
+  content_hash: sha256:aaf17bf42b4f80c5d88d616e8f7ee68b60dc567fbbfe93fb32f7cfca365afc5c
+- repo_url: google/skills
+  host: github.com
+  resolved_commit: cef6ac37ac85699c778f28e48433dc52e63c0605
+  virtual_path: cloud/recipes/google-cloud-recipe-auth
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .github/skills/google-cloud-recipe-auth
+  content_hash: sha256:ab6de3028e6bbf55e7361ac16af3df9fa45b668d2183c5479d57773abac35c37
+- repo_url: google/skills
+  host: github.com
+  resolved_commit: cef6ac37ac85699c778f28e48433dc52e63c0605
+  virtual_path: cloud/recipes/google-cloud-recipe-onboarding
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .github/skills/google-cloud-recipe-onboarding
+  content_hash: sha256:c5dceda57848ea6206c626c440f63afda6afc9d6254fcae1c68db785d90befae
+- repo_url: google/skills
+  host: github.com
+  resolved_commit: cef6ac37ac85699c778f28e48433dc52e63c0605
+  virtual_path: cloud/well-architected-framework/google-cloud-waf-cost-optimization
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .github/skills/google-cloud-waf-cost-optimization
+  content_hash: sha256:d870a9e246f8e38c05a44edfaef0a73e61b137782243ebe32cc383dc7b32dfe9
+- repo_url: google/skills
+  host: github.com
+  resolved_commit: cef6ac37ac85699c778f28e48433dc52e63c0605
+  virtual_path: cloud/well-architected-framework/google-cloud-waf-reliability
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .github/skills/google-cloud-waf-reliability
+  content_hash: sha256:865cdf0138cc97427b8c254017fc627f48ccafb39ddf89c568da2a73fe8c0cc5
+- repo_url: google/skills
+  host: github.com
+  resolved_commit: cef6ac37ac85699c778f28e48433dc52e63c0605
+  virtual_path: cloud/well-architected-framework/google-cloud-waf-security
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .github/skills/google-cloud-waf-security
+  content_hash: sha256:f043ada8752152cb3ce4fc903f665552406fefb18ef3c0178839275feb9fdd5c
